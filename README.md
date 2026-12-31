@@ -4,7 +4,7 @@ Know the true cost of a loan before you sign.
 
 **Live:** https://beforeyouloan.useful-indeed.com
 
-Before You Loan shows the real cost of a loan before you commit to it. Enter your income, expenses and the loan's terms, and it tells you the total amount you'll pay back, the effective interest rate, how the monthly payment fits your budget, what happens if you pay late, and safer alternatives to consider. It speaks Taglish, like most of us do.
+Before You Loan shows the real cost of a loan before you commit to it. Enter your income, expenses and the loan's terms, and it tells you the total amount you'll pay back, the effective interest rate, how the monthly payment fits your budget, what happens if you pay late, and safer alternatives to consider. It speaks Taglish, like most of us do. It also compares three offers by their real interest, shows what extra payments save, and works out how much you can safely borrow.
 
 ## How to use
 

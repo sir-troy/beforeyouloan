@@ -4,6 +4,15 @@ window.USEFUL_VERSION_LOG = {
   "app": "Before You Loan",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-31",
+      "notes": [
+        "Ikumpara ang tatlong offer sa totoong interest",
+        "Ano ang matitipid kapag may dagdag na hulog, may listahan para sa Excel",
+        "Hanggang magkano lang ang kaya mong utangin"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-04",
       "notes": [
